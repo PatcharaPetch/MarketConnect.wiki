@@ -32,10 +32,14 @@
 ***
 
 > ## วิธีการสมัคร (Registration)
+
+> ![5](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/49b7d2b3-aa93-428e-97f1-7df847d0058f)
 > * เข้าสู่เว็บไซต์ของ Google Cloud: [cloud.google.com](https://cloud.google.com/)
+> ![6](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/7e7f4deb-6886-4061-9a18-a48d831519fc)
 > * คลิกที่ "Get Started for Free" เพื่อเริ่มกระบวนการสมัคร
 > * กรอกข้อมูลที่จำเป็น เช่น ข้อมูลบัญชี Google และข้อมูลการชำระเงิน (ถ้าจำเป็น)
 > * ตรวจสอบอีเมลยืนยันและดำเนินการตามคำแนะนำ
+
 > ## การติดตั้งหรือการตั้งค่า (Configuration)
 > * เข้าสู่บัญชีผู้ใช้งานบน Google Cloud
 > * สร้าง Virtual Machine (VM) หรือสิ่งที่เกี่ยวข้องบนพื้นฐานของความต้องการของแอปพลิเคชัน
@@ -52,7 +56,11 @@
 > ## วิธีการสมัคร (Registration)
 > * ไม่จำเป็นต้องสมัครในกระบวนการนี้
 > ## การติดตั้งหรือการตั้งค่า (Configuration)
+
+> ![13](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/7043f178-cac2-47a8-9018-eed465328b7b)
+> ![14](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/1da3f543-8cb2-44a8-a73a-25876448b8c3)
 > * ติดตั้ง Node.js บนเครื่องคอมพิวเตอร์ของคุณ
+> ![16](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/24ef6002-ac6a-4284-ae76-9cf7c6ee3699)
 > * ใช้คำสั่งใน Command Line Interface (CLI) เพื่อสร้างโปรเจค React ใหม่
 > * เริ่มเขียนและแก้ไขโค้ดในโปรเจค React ด้วย Visual Studio Code หรือเครื่องมืออื่น ๆ
 
@@ -74,7 +82,7 @@
 > * เปิด Visual Studio Code บนเครื่องคอมพิวเตอร์ของคุณ
 
 > ![12](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/52ad412c-36db-46fb-b792-b2c8c3a0f2bb)
-> * ติดตั้ง Extensions ที่เกี่ยวข้องกับงานการพัฒนาของคุณ เช่น Git Extension หรือ React Extension
+> * ติดตั้ง Extensions ที่เกี่ยวข้องกับงานการพัฒนา เช่น Git Extension หรือ React Extension
 > * เริ่มใช้งาน Visual Studio Code ในการเขียนและแก้ไขโค้ดของคุณ
 
 
