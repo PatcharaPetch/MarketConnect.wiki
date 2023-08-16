@@ -27,25 +27,32 @@
 > ***
 
 
-# **2. Cloud for App Deployment - Google Cloud**
+# **2. Cloud for App Deployment - Amazon Web Services (AWS)**
 
 ***
 
 > ## วิธีการสมัคร (Registration)
 
-> ![5](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/49b7d2b3-aa93-428e-97f1-7df847d0058f)
-> * เข้าสู่เว็บไซต์ของ Google Cloud: [cloud.google.com](https://cloud.google.com/)
-> ![6](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/7e7f4deb-6886-4061-9a18-a48d831519fc)
-> * คลิกที่ "Get Started for Free" เพื่อเริ่มกระบวนการสมัคร
-> * กรอกข้อมูลที่จำเป็น เช่น ข้อมูลบัญชี Google และข้อมูลการชำระเงิน (ถ้าจำเป็น)
-> * ตรวจสอบอีเมลยืนยันและดำเนินการตามคำแนะนำ
+> ![1](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/0fc7ba0b-23df-414f-b7fa-745824cd8ac6)
+> * เข้าสู่เว็บไซต์ของ Amazon Web Services (AWS): [aws.amazon.com](https://aws.amazon.com/)
+
+> ![2](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/ae83c4ae-2b59-47a0-9a2d-946558584d88)
+> * คลิกที่ "Create an AWS Account" เพื่อเริ่มกระบวนการสมัคร
+> * กรอกข้อมูลที่ร้องขอ เช่น ข้อมูลบัญชี Amazon และข้อมูลการชำระเงิน (ถ้าจำเป็น)
+
+> ![3](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/87cf108a-a308-48dc-b80c-ed31f579303e)
+> * ตรวจสอบอีเมลยืนยันและดำเนินการตามคำแนะนำเพื่อเปิดใช้บัญชี
 
 > ## การติดตั้งหรือการตั้งค่า (Configuration)
-> * เข้าสู่บัญชีผู้ใช้งานบน Google Cloud
-> * สร้าง Virtual Machine (VM) หรือสิ่งที่เกี่ยวข้องบนพื้นฐานของความต้องการของแอปพลิเคชัน
-> * ทำการติดตั้งระบบปฏิบัติการและเซอร์วิสที่จำเป็น
-> * อัปโหลดแอปพลิเคชันของคุณลงใน VM โดยใช้ SSH หรือเครื่องมือติดตั้งอื่น ๆ
-> * ตั้งค่า Firewall, Security Groups และคอนฟิกเพื่อให้แอปพลิเคชันของคุณทำงานอย่างถูกต้องและปลอดภัย
+
+> ![4](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/d26e8b28-bf63-4bf9-8ebb-2fc4ca76bc98)
+> * เข้าสู่บัญชีผู้ใช้งานบน AWS Console
+
+> ![5](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/0bc29cdd-0f07-4013-b7ce-55e77e774dbb)
+> * เลือกบริการที่ต้องการใช้สำหรับการ Deploy แอปพลิเคชัน เช่น Amazon EC2 (Elastic Compute Cloud) หรือ AWS Elastic Beanstalk
+> * ติดตั้งและกำหนดค่าเซอร์วิสตามความต้องการของแอปพลิเคชัน
+> * อัปโหลดแอปพลิเคชันของคุณลงในเซอร์วิสโดยใช้ SSH หรือเครื่องมือติดตั้งอื่น ๆ
+> * ตั้งค่าระบบความปลอดภัยและเครือข่ายตามความต้องการ
 
 ***
 
