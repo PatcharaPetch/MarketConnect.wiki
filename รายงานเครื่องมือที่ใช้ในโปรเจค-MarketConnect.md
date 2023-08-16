@@ -63,10 +63,17 @@
 ***
 
 > ## วิธีการสมัคร (Registration)
+
+> ![10](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/caa7e621-5841-4aac-ba48-fc0b18f03968)
 > * เข้าสู่เว็บไซต์ของ Visual Studio Code: [code.visualstudio.com](https://code.visualstudio.com/)
 > * ดาวน์โหลดและติดตั้ง Visual Studio Code ตามขั้นตอนที่ระบุ
+
 > ## การติดตั้งหรือการตั้งค่า (Configuration)
+
+> ![11](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/6caf5659-9379-4149-ad8c-43f1b3696754)
 > * เปิด Visual Studio Code บนเครื่องคอมพิวเตอร์ของคุณ
+
+> ![12](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/52ad412c-36db-46fb-b792-b2c8c3a0f2bb)
 > * ติดตั้ง Extensions ที่เกี่ยวข้องกับงานการพัฒนาของคุณ เช่น Git Extension หรือ React Extension
 > * เริ่มใช้งาน Visual Studio Code ในการเขียนและแก้ไขโค้ดของคุณ
 
