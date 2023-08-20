@@ -67,8 +67,14 @@
 > ![13](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/7043f178-cac2-47a8-9018-eed465328b7b)
 > ![14](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/1da3f543-8cb2-44a8-a73a-25876448b8c3)
 > * ติดตั้ง Node.js บนเครื่องคอมพิวเตอร์ของคุณ
+
 > ![16](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/24ef6002-ac6a-4284-ae76-9cf7c6ee3699)
+> ![1](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/747f9459-8396-4921-a03f-a08b5d718690)
+> ![2](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/e4333e80-d7b2-4b7a-b220-30592f2d009c)
+> ![3](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/9e9466b1-6550-4ae2-a9a6-6c3270d01929)
 > * ใช้คำสั่งใน Command Line Interface (CLI) เพื่อสร้างโปรเจค React ใหม่
+
+> ![4](https://github.com/PatcharaPetch/MarketConnect/assets/109201582/cf0f1b1f-ada2-4729-bff2-9e85f556d17f)
 > * เริ่มเขียนและแก้ไขโค้ดในโปรเจค React ด้วย Visual Studio Code หรือเครื่องมืออื่น ๆ
 
 ***
